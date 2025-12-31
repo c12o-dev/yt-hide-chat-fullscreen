@@ -1,0 +1,18 @@
+{
+    "manifest_version": 3,
+    "name": "YouTube Fullscreen Hide Chat",
+    "version": "1.0.0",
+    "description": "YouTube全画面時にライブ/プレミアのチャットパネルを非表示にします。",
+    "content_scripts": [
+        {
+            "matches": [
+                "https://www.youtube.com/watch*",
+                "https://www.youtube.com/live*"
+            ],
+            "js": [
+                "content.js"
+            ],
+            "run_at": "document_idle"
+        }
+    ]
+}
